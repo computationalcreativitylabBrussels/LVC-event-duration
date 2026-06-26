@@ -129,10 +129,10 @@ if __name__ == '__main__':
         
 
     # with decade
-    # python explore_vectorspace/semantic_word_projection.py --vectorspace=PATH-TO/LVC-event-duration/code/io/ppmi.txt --basis-dimension=2000 --input-words=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration/calibration_words.txt --projection-words=PATH-TO/LVC-event-duration/code/io/duration_liu_chersoni.csv --output=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration
+    # source ../.env && python explore_vectorspace/semantic_word_projection.py --vectorspace=$PATH_TO_REPO/code/io/ppmi.txt --basis-dimension=2000 --input-words=$PATH_TO_REPO/code/io/projection_calibration/calibration/calibration_words.txt --projection-words=$PATH_TO_REPO/code/io/duration_liu_chersoni.csv --output=$PATH_TO_REPO/code/io/projection_calibration/calibration
 
     # without decade
-    # python explore_vectorspace/semantic_word_projection.py --vectorspace=PATH-TO/LVC-event-duration/code/io/ppmi.txt --basis-dimension=2000 --input-words=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration_without_decade/calibration_words.txt --projection-words=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration_without_decade/duration_liu_chersoni_NO_DECADE.csv --output=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration_without_decade
+    # source ../.env && python explore_vectorspace/semantic_word_projection.py --vectorspace=$PATH_TO_REPO/code/io/ppmi.txt --basis-dimension=2000 --input-words=$PATH_TO_REPO/code/io/projection_calibration/calibration_without_decade/calibration_words.txt --projection-words=$PATH_TO_REPO/code/io/projection_calibration/calibration_without_decade/duration_liu_chersoni_NO_DECADE.csv --output=$PATH_TO_REPO/code/io/projection_calibration/calibration_without_decade
 
   
 

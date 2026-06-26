@@ -189,7 +189,7 @@ if __name__ == '__main__':
             for score in projection_scores:
                 out.write(f"{score}\n")
             
-    # python explore_vectorspace/semantic_projection_sentences.py --vectorspace=PATH-TO/io/ppmi.txt --basis-dimension=2000 --projection-words=PATH-TO/io/duration_liu_chersoni.csv  --sentences=PATH-TO/io/lvc_fvc_sentences --output=PATH-TO/io/lvc_fvc_sentence_projections
+    # source ../.env && python explore_vectorspace/semantic_projection_sentences.py --vectorspace=PATH-TO/io/ppmi.txt --basis-dimension=2000 --projection-words=PATH-TO/io/duration_liu_chersoni.csv  --sentences=PATH-TO/io/lvc_fvc_sentences --output=PATH-TO/io/lvc_fvc_sentence_projections
 
 
 

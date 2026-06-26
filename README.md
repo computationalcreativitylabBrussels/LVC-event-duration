@@ -9,10 +9,12 @@ All the required Python libraries are listed in `code/env.yml`.
 # Usage Example
 To run the code in `/code/explore_vectorspace/semantic_projection.py` execute the command below in your terminal (after activating your own Python virtual environment with all the required dependencies installed).
 
-Replace `PATH-TO` by the path to your local copy of this code repository.
+Make a `.env` file at the same level where this README is saved within your local copy of this repository. In that file, create an environment variable `PATH_TO_REPO` with the absolute path to your local copy of this repository.
+
+Execute the code by loading the environment variable and then running the Python code, e.g.,:
 
 ```
-python explore_vectorspace/semantic_projection.py --vectorspace=PATH-TO/LVC-event-duration/code/io/ppmi.txt --basis-dimension=2000 --lvcs=PATH-TO/LVC-event-duration/code/io/LVC-FVC-pairs.csv --projection-words=PATH-TO/LVC-event-duration/code/io/duration_liu_chersoni.csv --output=PATH-TO/LVC-event-duration/code/io/projection_plain_verbs
+source ../.env && python explore_vectorspace/semantic_projection.py --vectorspace=$PATH_TO_REPO/code/io/ppmi.txt --basis-dimension=2000 --lvcs=$PATH_TO_REPO/code/io/LVC-FVC-pairs.csv --projection-words=$PATH_TO_REPO/code/io/duration_liu_chersoni.csv --output=$PATH_TO_REPO/code/io/projection_plain_verbs
 ```
 
 # Licence

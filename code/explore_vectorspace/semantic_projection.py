@@ -150,7 +150,7 @@ if __name__ == '__main__':
     
     # Validation of the duration scale
     
-    # python explore_vectorspace/semantic_projection.py --vectorspace=PATH-TO/LVC-event-duration/code/io/ppmi.txt --basis-dimension=2000 --lvcs=PATH-TO/LVC-event-duration/code/io/LVC-FVC-pairs.csv --projection-words=PATH-TO/LVC-event-duration/code/io/duration_liu_chersoni.csv --output=PATH-TO/LVC-event-duration/code/io/projection_plain_verbs
+    # source ../.env && python explore_vectorspace/semantic_projection.py --vectorspace=$PATH_TO_REPO/code/io/ppmi.txt --basis-dimension=2000 --lvcs=$PATH_TO_REPO/code/io/LVC-FVC-pairs.csv --projection-words=$PATH_TO_REPO/code/io/duration_liu_chersoni.csv --output=$PATH_TO_REPO/code/io/projection_plain_verbs
 
 
 

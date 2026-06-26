@@ -93,6 +93,6 @@ if __name__ == '__main__':
     matched_paths_df.to_csv(OUTPUT_PATH+"/corresponding_filepaths.txt",index=False)
     
 
-# python preprocess/get_corresponding_files.py --lvcs-examples=PATH-TO/LVC-event-duration/data/LVCs/EN_LVCs_single_word_fvc.csv --sentences=PATH-TO/LVC-event-duration/code/io/lvc_fvc_sentences --output=PATH-TO/LVC-event-duration/code/io
+# source ../.env && python preprocess/get_corresponding_files.py --lvcs-examples=$PATH_TO_REPO/data/LVCs/EN_LVCs_single_word_fvc.csv --sentences=$PATH_TO_REPO/code/io/lvc_fvc_sentences --output=$PATH_TO_REPO/code/io
 
 

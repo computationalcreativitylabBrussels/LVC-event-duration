@@ -206,7 +206,7 @@ if __name__ == '__main__':
  
     # BNC + BNC2014Spoken
 
-    # python build_vectorspace/build_count_based_vs.py --input PATH-TO/LVC-event-duration/data/no_ART-PUNC-UNC-TRUNC-INTERJ --freqs PATH-TO/LVC-event-duration/data/ANON_NUM_-BNC_COMBINED-freq-no_ART-PUNC-UNC-TRUNC-INTERJ_pipeline.txt --output PATH-TO/LVC-event-duration/code/io
+    # source ../.env && python build_vectorspace/build_count_based_vs.py --input $PATH_TO_REPO/data/no_ART-PUNC-UNC-TRUNC-INTERJ --freqs $PATH_TO_REPO/data/ANON_NUM_-BNC_COMBINED-freq-no_ART-PUNC-UNC-TRUNC-INTERJ_pipeline.txt --output $PATH_TO_REPO/code/io
 
 
    

@@ -127,18 +127,18 @@ if __name__ == "__main__":
     #---------------
     # preprocess BNC:
 
-    # python preprocess_bnc.py --bnc-type BNC --bnc-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts --output-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts_preproc_cbvs/plain_sentences_tagged --pos-tags True --punctuation True --unclassified True --truncated True
+    # source ../.env && python preprocess_bnc.py --bnc-type BNC --bnc-path $PATH_TO_REPO/data/BNC/SpokenTexts --output-path $PATH_TO_REPO/data/BNC/SpokenTexts_preproc_cbvs/plain_sentences_tagged --pos-tags True --punctuation True --unclassified True --truncated True
 
-    # python preprocess_bnc.py --bnc-type BNC --bnc-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts --output-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts_preproc_cbvs/no_punctuation --pos-tags True --punctuation False --unclassified True --truncated True
+    # source ../.env && python preprocess_bnc.py --bnc-type BNC --bnc-path $PATH_TO_REPO/data/BNC/SpokenTexts --output-path $PATH_TO_REPO/data/BNC/SpokenTexts_preproc_cbvs/no_punctuation --pos-tags True --punctuation False --unclassified True --truncated True
 
-    # python preprocess_bnc.py --bnc-type BNC --bnc-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts --output-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts_preproc_cbvs/no_punctuation_no_unclassified --pos-tags True --punctuation False --unclassified False --truncated True
+    # source ../.env && python preprocess_bnc.py --bnc-type BNC --bnc-path $PATH_TO_REPO/data/BNC/SpokenTexts --output-path $PATH_TO_REPO/data/BNC/SpokenTexts_preproc_cbvs/no_punctuation_no_unclassified --pos-tags True --punctuation False --unclassified False --truncated True
 
-    # python preprocess_bnc.py --bnc-type BNC --bnc-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts --output-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts_preproc_cbvs/no_punctuation_no_unclassified_no_truncated --pos-tags True --punctuation False --unclassified False --truncated False
+    # source ../.env && python preprocess_bnc.py --bnc-type BNC --bnc-path $PATH_TO_REPO/data/BNC/SpokenTexts --output-path $PATH_TO_REPO/data/BNC/SpokenTexts_preproc_cbvs/no_punctuation_no_unclassified_no_truncated --pos-tags True --punctuation False --unclassified False --truncated False
 
-    # python preprocess/preprocess_bnc.py --bnc-type BNC --bnc-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts --output-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts_preproc_cbvs/no_ART-PUNC-UNC-TRUNC-INTERJ --pos-tags True --punctuation False --unclassified False --truncated False --articles=False --interjections=False
+    # source ../.env && python preprocess/preprocess_bnc.py --bnc-type BNC --bnc-path $PATH_TO_REPO/data/BNC/SpokenTexts --output-path $PATH_TO_REPO/data/BNC/SpokenTexts_preproc_cbvs/no_ART-PUNC-UNC-TRUNC-INTERJ --pos-tags True --punctuation False --unclassified False --truncated False --articles=False --interjections=False
 
     #--- not lemmatised no POS
-    # python preprocess/preprocess_bnc.py --bnc-type BNC --bnc-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts --output-path PATH-TO/LVC-event-duration/data/BNC/SpokenTexts_preproc_cbvs/NOT_LEM-no_POS-PUNC-UNC-TRUNC-INTERJ --pos-tags False --punctuation False --unclassified False --truncated False --articles=True --interjections=False --lemmatise=False
+    # source ../.env && python preprocess/preprocess_bnc.py --bnc-type BNC --bnc-path $PATH_TO_REPO/data/BNC/SpokenTexts --output-path $PATH_TO_REPO/data/BNC/SpokenTexts_preproc_cbvs/NOT_LEM-no_POS-PUNC-UNC-TRUNC-INTERJ --pos-tags False --punctuation False --unclassified False --truncated False --articles=True --interjections=False --lemmatise=False
 
     #---------------
 
@@ -147,19 +147,19 @@ if __name__ == "__main__":
 
     # - plain_sentences_tagged:
 
-    # python preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/tagged --output-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/tagged_plain_sentences_tagged --pos-tags True --punctuation True --unclassified True --truncated True
+    # source ../.env && python preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/tagged --output-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/tagged_plain_sentences_tagged --pos-tags True --punctuation True --unclassified True --truncated True
 
     # - no_punctuation: 
 
-    # python preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/tagged --output-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/no_punctuation --pos-tags True --punctuation False --unclassified True --truncated True
+    # source ../.env && python preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/tagged --output-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/no_punctuation --pos-tags True --punctuation False --unclassified True --truncated True
 
     # - no_punctuation_no_unclassified_no_truncated:
 
-    # python preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/tagged --output-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/no_punctuation_no_unclassified_no_truncated --pos-tags True --punctuation False --unclassified False --truncated False
+    # source ../.env && python preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/tagged --output-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/no_punctuation_no_unclassified_no_truncated --pos-tags True --punctuation False --unclassified False --truncated False
 
-    # python preprocess/preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/tagged --output-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken_preproc/no_ART-PUNC-UNC-TRUNC-INTERJ --pos-tags True --punctuation False --unclassified False --truncated False --articles=False --interjections=False
+    # source ../.env && python preprocess/preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/tagged --output-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken_preproc/no_ART-PUNC-UNC-TRUNC-INTERJ --pos-tags True --punctuation False --unclassified False --truncated False --articles=False --interjections=False
 
     #--- not lemmatised no POS
-    # python preprocess/preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken/tagged --output-path PATH-TO/LVC-event-duration/data/bnc2014spoken-xml/spoken_preproc/NOT_LEM-no_POS-PUNC-UNC-TRUNC-INTERJ --pos-tags False --punctuation False --unclassified False --truncated False --articles=True --interjections=False --lemmatise=False
+    # source ../.env && python preprocess/preprocess_bnc.py --bnc-type BNC2014spoken --bnc-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken/tagged --output-path $PATH_TO_REPO/data/bnc2014spoken-xml/spoken_preproc/NOT_LEM-no_POS-PUNC-UNC-TRUNC-INTERJ --pos-tags False --punctuation False --unclassified False --truncated False --articles=True --interjections=False --lemmatise=False
 
     #---------------

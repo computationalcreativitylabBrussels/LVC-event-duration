@@ -274,7 +274,7 @@ if __name__ == "__main__":
 
 
 
-    # python preprocess/extract_lvc_fvc_sentences.py --lvcs=PATH-TO/LVC-event-duration/data/LVCs/EN_LVCs_single_word_fvc.csv --bnc=PATH-TO/LVC-event-duration/data/BNC_combined/no_ART-PUNC-UNC-TRUNC-INTERJ --bnc-no-lem-pos=PATH-TO/LVC-event-duration/data/BNC_combined/NOT_LEM-no_POS-PUNC-UNC-TRUNC-INTERJ --target-words=PATH-TO/io/CBVS_target_words.csv/part-00000-dfd4c6f7-ffb0-4b1d-afab-fe3300c255dd-c000.csv --output=PATH-TO/io/lvc_fvc_sentences
+    # source ../.env && python preprocess/extract_lvc_fvc_sentences.py --lvcs=$PATH_TO_REPO/data/LVCs/EN_LVCs_single_word_fvc.csv --bnc=$PATH_TO_REPO/data/BNC_combined/no_ART-PUNC-UNC-TRUNC-INTERJ --bnc-no-lem-pos=$PATH_TO_REPO/data/BNC_combined/NOT_LEM-no_POS-PUNC-UNC-TRUNC-INTERJ --target-words=PATH-TO/io/CBVS_target_words.csv/part-00000-dfd4c6f7-ffb0-4b1d-afab-fe3300c255dd-c000.csv --output=PATH-TO/io/lvc_fvc_sentences
 
 
 

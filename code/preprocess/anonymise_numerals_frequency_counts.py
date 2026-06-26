@@ -76,5 +76,5 @@ if __name__ == "__main__":
 
     final_df.to_csv(OUTPUT_PATH + "ANON_NUM_-" + filename, sep="|", index=False, header=False)
 
-    # python preprocess/anonymise_numerals_frequency_counts.py --freqs=PATH-TO/LVC-event-duration/data/BNC_COMBINED-freq-no_ART-PUNC-UNC-TRUNC-INTERJ_pipeline.txt --output=PATH-TO/anon_frequencies
+    # source ../.env && python preprocess/anonymise_numerals_frequency_counts.py --freqs=$PATH_TO_REPO/data/BNC_COMBINED-freq-no_ART-PUNC-UNC-TRUNC-INTERJ_pipeline.txt --output=PATH-TO/anon_frequencies
 

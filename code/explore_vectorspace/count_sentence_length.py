@@ -13,8 +13,6 @@ import pandas as pd
 import re
 
 ARGS = docopt(__doc__)
-
-
 OUTPUT_PATH = ARGS['--output']
 SENTENCES_PATH = ARGS['--sentences']
 
@@ -76,6 +74,6 @@ if __name__ == '__main__':
 
 
     # SENTENCE PROJECTIONS
-    # python explore_vectorspace/count_sentence_length.py --sentences=PATH-TO/LVC-event-duration/code/io/lvc_fvc_sentences --output=PATH-TO/LVC-event-duration/code/io/lvc_fvc_sentence_lengths
+    # source ../.env && python explore_vectorspace/count_sentence_length.py --sentences=$PATH_TO_REPO/code/io/lvc_fvc_sentences --output=$PATH_TO_REPO/code/io/lvc_fvc_sentence_lengths
 
 

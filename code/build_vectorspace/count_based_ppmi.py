@@ -129,6 +129,6 @@ if __name__ == '__main__':
 
 
 
-    # python build_vectorspace/count_based_ppmi.py --vectorspace PATH-TO/LVC-event-duration/code/io/VS.txt --output PATH-TO/LVC-event-duration/code/io
+    # source ../.env && python build_vectorspace/count_based_ppmi.py --vectorspace $PATH_TO_REPO/code/io/VS.txt --output $PATH_TO_REPO/code/io
 
 

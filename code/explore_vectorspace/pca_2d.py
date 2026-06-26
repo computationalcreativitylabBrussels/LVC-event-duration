@@ -101,5 +101,5 @@ if __name__ == '__main__':
     plt.show()
 
 
-    # python explore_vectorspace/pca_2d.py --vectorspace=PATH-TO/LVC-event-duration/code/io/ppmi.txt --basis-dimension=2000 --input-words=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration/semantic_projections_pca_input.txt --projection-scale=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration/semantic_projection_scale.txt --output=PATH-TO/LVC-event-duration/code/io/projection_calibration/calibration/
+    # source ../.env && python explore_vectorspace/pca_2d.py --vectorspace=$PATH_TO_REPO/code/io/ppmi.txt --basis-dimension=2000 --input-words=$PATH_TO_REPO/code/io/projection_calibration/calibration/semantic_projections_pca_input.txt --projection-scale=$PATH_TO_REPO/code/io/projection_calibration/calibration/semantic_projection_scale.txt --output=$PATH_TO_REPO/code/io/projection_calibration/calibration/
 
