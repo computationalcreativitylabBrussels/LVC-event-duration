@@ -1,0 +1,18 @@
+Only extract names of imported packages or modules
+--------------------------------------------------
+cat /Users/lindehuybrecht/Documenten/CW/PhD/PhD-research/LVC-event-duration/code/preprocess/preprocess_bnc.py | ggrep -oP '^import\s\K(\w+)((?:,)(?:\s*)(\w*))*|^from\s\K(\w+)((?:\.)(\w*))*\s(?=import)' > imports.txt
+
+Sort extracted packages/modules and remove duplicates
+-----------------------------------------------------
+find . -type f -exec cat {} + | ggrep -aoP '^import\s\K(\w+)((?:,)(?:\s*)(\w*))*(?=\s*)|^from\s\K(\w+)((?:\.)(\w*))*\s(?=import)' | sort -u > imports.txt
+
+find . -type f -exec cat {} + | ggrep -aoP '^import\s\K(\w+)((,)(\s*)(\w*))*(?=\s*)|^from\s\K(\w+)((\.)(\w*))*(?=\simport)' | sort -u > imports.txt
+
+MANUALLY
+--------
+- edit lines with "pkg1,()pkg2" => separate at comma and remove if duplicate
+- edit lines with "pkg1.mod" => remove mod
+- remove local user-implemented modules (util)
+- remove all built-in Python modules listed on https://docs.python.org/3/py-modindex.html
+- add version numbers based on auto-generated-requirements.txt file automatically generated
+=> USE requirements.txt file to install all required Python packages
