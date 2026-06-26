@@ -14,7 +14,6 @@ from sklearn.decomposition import PCA
 from sklearn.model_selection import train_test_split
 import matplotlib.pyplot as plt
 import seaborn as sns
-from sympy import rotations
 
 from pyspark.sql import SparkSession
 import numpy as np

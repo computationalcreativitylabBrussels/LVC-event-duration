@@ -3,7 +3,6 @@
     
 Anonymise and accumulate (per part-of-speech) numerals in frequency counts.
 """
-from fileinput import filename
 from docopt import docopt
 
 import stanza

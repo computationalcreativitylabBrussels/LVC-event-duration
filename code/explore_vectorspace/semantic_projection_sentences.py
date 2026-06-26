@@ -3,18 +3,14 @@
     
 Perform semantic projection technique of Grand et al. (2022) on sentences containing the target LVCs or FVCs.
 """
-from collections import defaultdict
 from functools import reduce
-import token
 from docopt import docopt
-from sympy import false, li
 
 from pyspark.sql import SparkSession
 
 import logging
 
 import operator
-from itertools import chain
 
 
 from util.read import read_ppmi_vector_space

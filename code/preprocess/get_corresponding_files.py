@@ -6,32 +6,11 @@ Obtain a CSV with pairs of files that correspond to LVC_sentences_path,FVC_sente
 This CSV file can serve as input for the Python script that does the semantic projections.
 """
 from collections import defaultdict
-from functools import reduce
-import token
 from docopt import docopt
-from sympy import false, li
-from torch import full
-
-from pyspark.sql import SparkSession
-
 import logging
-
-import operator
-from itertools import chain
-
-
-from util.read import read_ppmi_vector_space
-from util.write import write_to_file
-from util.misc import convert_to_sparse_vector
-
-import re
 import pandas as pd
-
 import os
-import glob
 
-from scipy.sparse import csr_array, linalg, sparray, lil_array
-import numpy as np
 
 ARGS = docopt(__doc__)
 
