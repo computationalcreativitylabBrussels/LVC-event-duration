@@ -1,5 +1,5 @@
 # How Long Does a Quick Kiss Take? Studying Event Duration of Light Verb Constructions Using Explicit Word Embeddings
-Repo for LREC 2026 paper "How Long Does a Quick Kiss Take? Studying Event Duration of Light Verb Constructions Using Explicit Word Embeddings" by Lin de Huybrecht , Geraint A. Wiggins
+Repo for LREC 2026 paper  ["How Long Does a Quick Kiss Take? Studying Event Duration of Light Verb Constructions Using Explicit Word Embeddings" by Lin de Huybrecht , Geraint A. Wiggins](https://doi.org/10.63317/5gsno5o8o3ve)
 
 contact details: lin.de.huybrecht@vub.be
 
@@ -22,6 +22,24 @@ Distributed under MIT licence.  See LICENSE for more details.
 Please cite the following paper:
 
 ```
-TO BE UPDATED with LREC2026 conference proceedings details
+Huybrecht, L. d., & Wiggins, G. A. (2026). How Long Does a Quick Kiss Take? Studying Event Duration of Light Verb Constructions Using Explicit Word Embeddings. In Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026) (pp. 9618–9634). European Language Resources Association (ELRA). https://doi.org/10.63317/5gsno5o8o3ve.
 ```
+
+BibTeX citation:
+
+```
+@inproceedings{huybrecht-etal-2026-how,
+  title = {How Long Does a Quick Kiss Take? Studying Event Duration of Light Verb Constructions Using Explicit Word Embeddings},
+  author = {Huybrecht, Lin de and Wiggins, Geraint A.},
+  booktitle = {Proceedings of the Fifteenth Language Resources and Evaluation Conference (LREC 2026)},
+  month = {May},
+  year = {2026},
+  pages = {9618--9634},
+  address = {Palma, Mallorca, Spain},
+  publisher = {European Language Resources Association (ELRA)},
+  editor = {Piperidis, Stelios and Bel, Núria and van den Heuvel, Henk and Ide, Nancy and Krek, Simon and Toral, Antonio},
+  doi = {10.63317/5gsno5o8o3ve}
+}
+```
+
 [Google Scholar updates](https://scholar.google.com/citations?user=rV3WQCoAAAAJ&hl=en)
